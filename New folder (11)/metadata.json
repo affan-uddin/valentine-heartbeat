@@ -1,0 +1,8 @@
+{
+  "name": "HeartBeat Together",
+  "description": "An intimate real-time connection app for couples to share heartbeats and visual love notes across any distance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
